@@ -1,0 +1,13 @@
+cat > .gitignore << 'EOF'
+# compiled binaries
+city_hub/city_hub
+city_manager/city_manager
+monitor_reports/monitor_reports
+scorer/scorer
+*.o
+
+# runtime data
+city_manager/data/
+city_manager/active_reports-*
+.monitor_pid
+EOF
